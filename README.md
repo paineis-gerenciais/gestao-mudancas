@@ -65,6 +65,8 @@ gestao-de-mudancas/
 ├── assets/
 │   ├── logo-esquerdo.png          ← logo "Pernambuco na Reforma"
 │   └── logo-direita.png           ← logo "Fundação Dom Cabral"
+├── favicon.svg                    ← ícone dos Painéis Gerenciais na aba do navegador (do repositório padroes)
+├── favicon-32.png                 ← o mesmo ícone em PNG, para navegadores sem SVG
 ├── exemplo-gestao-mudancas.json   ← plano de exemplo (opcional, para importar)
 ├── firestore.rules                ← regras de segurança do Firestore
 ├── .gitignore
